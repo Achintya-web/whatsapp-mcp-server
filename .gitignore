@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.env*
+# WhatsApp login keys and contacts: never commit these
+auth/
+contacts.json
